@@ -1,0 +1,17 @@
+# Ferramentas locais de apoio
+.kiro/
+.notebook/
+
+# Materiais de divulgação e resultados locais
+output/
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
